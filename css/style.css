@@ -1,0 +1,282 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+        font-family: sans-serif;
+    }
+/* ********** Shopping Cart & Login & Register & CartProducts *********** */
+header {
+    width: 100%;
+    height: 70px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(128, 128, 128, 0.5));
+    position: fixed;
+    top: 0;
+    z-index: 999;
+}
+.containar {
+    width: 80%;
+    margin: auto;
+}
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+.brand {
+    font-size: 35px;
+    color: #fff;
+    text-decoration: none;
+}
+.header-content nav ul {
+    list-style: none;
+    display: flex;
+}
+.header-content nav ul li a {
+    text-decoration: none;
+    font-size: 19px;
+    padding: 10px;
+    color: #fff;
+    margin: 0 5px;
+}
+#user_info {
+    display: none;
+}
+/* ************** LOGIN & REGISTER ********** */
+.section-form h2 {
+    color: #fff;
+}
+.section-form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: -webkit-linear-gradient(top, black, gray);
+    text-align: center;
+    padding: 25px;
+    width: 45%;
+    border-radius: 30px;
+}
+.section-form form input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    outline: none;
+    caret-color: red;
+}
+.section-form form input[type="submit"]:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+.box{
+    position: relative;
+
+    #show{
+        display: none;
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        right: 10px;
+        top: 4px;
+    }
+    .eye1 , .eye2{
+        position: absolute;
+        font-size: 25px;
+        right: 10px;
+        top: 5px;
+        cursor: pointer;
+    }
+    .eye2{
+        color: red;
+    }
+    .eye1{
+        display: none;
+        color: rgb(7, 146, 5);
+    }
+    #show:checked ~ .eye1{
+        display: block;
+    }
+    #show:checked ~ .eye2{
+        display: none;
+    }
+}
+/* ************* Shopping Cart ************ */
+.cart{
+    margin: 0 15px;
+    position: relative;
+}
+.cart i{
+    font-size: 25px;
+    color: #fff;
+    cursor: pointer;
+}
+.cart .badge{
+    display: none;
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: red;
+    color: #fff;
+    text-align: center;
+    padding: 2px;
+    top: -10px;
+    right: -10px;
+}
+.veiwProduct{
+    display: none;
+    position: absolute;
+    width: 200px;
+    background-color: rgb(224, 222, 222);
+    transform: translate(-40% , 22px);
+    text-align: center;
+    padding: 10px;
+    outline: 3px solid green;
+}
+.veiwProduct a{
+    display: block;
+    background-color: green;
+}
+    /* ********** Hero ********** */
+    .hero {
+        background-image: url('../img/photo-1503264116251-35a269479413.jpeg');
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 120px 0;
+        text-align: center;
+        position: relative;
+        margin-top: 70px;
+    }
+    .hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(42, 41, 41, 0.5); 
+    z-index: 0;
+}
+.hero h1,
+.hero p, 
+.hero a {
+    position: relative;
+    z-index: 1;
+}
+    .hero h1 {
+        font-size: 3rem;
+        font-weight: bold;
+    }
+    .hero p {
+        font-size: 1.2rem;
+        opacity: 0.9;
+    }
+    /* ************* Our Services ************* */
+    .service-card {
+        transition: 0.3s;
+        border: none;
+    }
+    .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+/* ************ products ************ */
+.title-product{
+    text-align: center;
+    color: #000;
+    font-size: 40px;
+    margin-top: 75px;
+}
+.products {
+    width: 100%;
+    margin-top: 80px;
+    display: flex;
+    gap: 25px; 
+    justify-content: center; 
+    flex-wrap: wrap;
+
+    .product-item {
+    width: 300px;
+    outline: 2px solid #ccc;
+    padding: 8px;
+    border-radius: 15px;
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+    }
+    .product-item img {
+        width: 100%;
+        height: 300px;
+        border-radius: 15px;
+        /* object-fit: cover; */
+    }
+    .product-desc {
+        margin-top: 10px;
+        line-height: 35px;
+        text-align: left;
+        padding-left: 10px;
+    }
+    .product-action {
+        margin-top: 10px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .product-action .add_to_cart {
+        width: 120px;
+        border: 0;
+        border-radius: 10px;
+        background-color: green;
+        padding: 10px;
+        margin-left: 0px;
+        color: #fff;
+        &:hover{
+            opacity: .8;
+            cursor: pointer;
+        }
+    }
+    .product-action i {
+        font-size: 35px;
+        color: #ddd;
+        cursor: pointer;
+        &:hover{
+            color: red;
+        }
+    }
+}
+/* ************* Carousel *********** */
+.custom-carousel-img {
+    height: 550px;  
+    border-radius: 10px; 
+}
+/* ************ Our Portfolio ************* */
+.portfolio img {
+    border-radius: 10px;
+    height: 250px; 
+    object-fit: cover; 
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.portfolio img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.team-member img {
+    border-radius: 50%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.team-member img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+/* ************ Footer *********** */
+    footer {
+        background: #797a7c;
+        color: white;
+        padding: 15px 0;
+        text-align: center;
+        font-size: 20px;
+    }
